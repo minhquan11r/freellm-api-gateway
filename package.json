@@ -1,0 +1,25 @@
+{
+  "name": "freellm-api-gateway",
+  "version": "1.0.0",
+  "description": "Self-hosted multi-provider LLM API gateway with key rotation, fallback routing, RBAC, and zero-trust conditional RAG.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Duong Minh Quan <112812954+minhquan11r@users.noreply.github.com>",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:py": "python3 -m unittest discover -s tests -p \"test_*.py\" -v",
+    "check:js": "node --check custom-server/app.js && node --check custom-server/middleware/auth-policy.js && node --check custom-server/middleware/requireAuth.js && node --check custom-server/middleware/conditionalRag.js && node --check custom-server/routes/admin.js && node --check custom-server/routes/auth.js && node --check custom-server/routes/conversations.js && node --check custom-server/services/auth.js && node --check scripts/patch_client_bundle.js"
+  },
+  "keywords": [
+    "llm-gateway",
+    "openai-proxy",
+    "api-key-rotation",
+    "fallback-routing",
+    "pgvector",
+    "rag",
+    "rbac"
+  ]
+}

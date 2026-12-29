@@ -1,0 +1,41 @@
+{
+  "mode": "standard",
+  "engines": {
+    "dedup": {
+      "enabled": true,
+      "minBlockChars": 80,
+      "minBlockLines": 3
+    },
+    "lite": {
+      "enabled": true
+    },
+    "read-lifecycle": {
+      "enabled": true
+    },
+    "toolfilter": {
+      "enabled": true,
+      "intensity": "standard",
+      "maxLinesPerResult": 250,
+      "maxCharsPerResult": 20000,
+      "disabledFilters": []
+    },
+    "jsoncompact": {
+      "enabled": true,
+      "minRows": 8
+    },
+    "relevance": {
+      "enabled": true,
+      "maxChars": 18000
+    },
+    "aging": {
+      "enabled": true,
+      "liveTurns": 5,
+      "condenseAfterTurns": 10
+    },
+    "hard-budget": {
+      "enabled": true
+    }
+  },
+  "trustProjectFilters": false,
+  "prefixFreeze": true
+}

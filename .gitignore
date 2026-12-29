@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data, SQLite databases, and backups
+data/
+backups/
+bak_*/
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+*.bak
+*.bak.*
+
+# Dependencies & build artifacts
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+coverage/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
